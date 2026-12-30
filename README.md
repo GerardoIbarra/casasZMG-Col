@@ -1,1 +1,151 @@
 # casasZMG-Col
+# Casas y Departamentos en Venta — ZMG (hasta 1,500,000 MXN)
+
+*Recopilación verificada en diciembre de 2026 en Inmuebles24, Vivanuncios y Mercado Libre Inmuebles. Total: **43 opciones únicas** (30 ventas formales + 13 remates bancarios / cesiones de derechos / solo contado).*
+
+## Resumen de tu perfil de búsqueda
+
+- **Presupuesto máximo:** 1,500,000 MXN
+- **Crédito:** Infonavit (sin mínimo de recámaras)
+- **Trabajo actual:** zona Plaza del Sol
+- **Renta actual:** zona Estación Patria (Tren Ligero Línea 1)
+- **Movilidad:** sin carro (prioridad a Tren Ligero L1–L4, Mi Macro Calzada y Mi Macro Periférico)
+- **Preferencia:** zona más bonita / tranquila ("no tan barrio")
+
+> [!NOTE]
+> Los precios, disponibilidad y condiciones pueden cambiar cada semana. Cuando el anuncio dice **"Preguntar"**, es una venta formal sin leyenda de "solo contado", pero conviene confirmar directamente si aceptan Infonavit tradicional y si tienen escrituras libres de gravamen.
+
+---
+
+## 1. ⭐ Top recomendadas (menos "barrio" + Tren/Macro viable hacia Plaza del Sol)
+
+Estas **4 opciones** son el mejor equilibrio entre entorno tranquilo, cercanía a transporte masivo y traslado viable a Plaza del Sol.
+
+| # | Municipio y colonia | Tipo y tamaño | Precio (MXN) | Transporte y ruta a Plaza del Sol | Infonavit | Enlace |
+|---|---|---|---|---|---|---|
+| 1 | **Guadalajara** — Col. Mezquitán (Calle Mezquitán 776) | Depto. · 2 rec · 1 baño · 1 estac. · 72 m² const. | 1,500,000 | **Tren L1 (Mezquitán)** directo a Patria (~20 min) + tu mismo camión; también cerca de **L3 (La Normal / Santuario)** | Preguntar | [Ver en Inmuebles24](https://www.inmuebles24.com/propiedades/clasificado/veclapin-departamento-en-mezquitan-muy-bien-ubicado-150884897.html) |
+| 2 | **Guadalajara** — Col. La Loma (Av. Revolución 1951, **Trevo**) | Suite nueva / preventa · 1 rec · 1 baño · 33 m² const. *(lobby, gym, rooftop, 2 elevadores)* | 1,485,000 *(bono de 50,000 MXN con 10% enganche)* | Sobre Av. Revolución, entre **L3 CUCEI (~800 m)** y **L3 Revolución (~900 m)** (~40–50 min a Plaza del Sol) | Preguntar | [Ver en Inmuebles24](https://www.inmuebles24.com/propiedades/clasificado/veclapin-suite-una-recamara-bono-50-mil-en-jun-y-amenidades-150081074.html) · [Espejo Vivanuncios](https://www.vivanuncios.com.mx/a-venta-departamento/la-loma/suite-una-recamara-bono-50-mil-en-jun-y-amenidades-roof-top-en-av-revolucion-a-10-minutos-del-centro/150081441) |
+| 3 | **Zapopan** — Col. La Tuzanía (De Los Cafetos 394) | Depto. · 2 rec · 1 baño · 55 m² const. | 1,440,000 | **Tren L3 (Arcos / Belenes)** y **Macro Periférico (Belenes)** (~10–15 min a pie); ~45–55 min a Plaza del Sol | Preguntar | [Ver en Inmuebles24](https://www.inmuebles24.com/propiedades/clasificado/veclapin-departamento-en-venta-en-la-tuzania!-151851158.html) |
+| 4 | **Guadalajara** — Arboledas del Sur | Depto. · 2 rec · 55 m² | 1,490,000 | **Tren L1 (Isla Raza / España)** (~15 min a pie) o camión directo (~20–25 min a Plaza del Sol) | Preguntar | [Ver en Vivanuncios](https://www.vivanuncios.com.mx/a-venta-departamento/arboledas-del-sur/departamento-en-venta-en-arboledas-del-sur/150823764) |
+
+---
+
+## 2. ✅ Cerca de Tren o Macro que SÍ confirman Infonavit o crédito
+
+Estas **6 opciones** confirman en la descripción que aceptan **Infonavit** o **"cualquier tipo de crédito"**. Toma en cuenta que varias están en colonias populares o más lejos de Plaza del Sol.
+
+| # | Municipio y colonia | Tipo y tamaño | Precio (MXN) | Transporte cercano | Infonavit (según anuncio) | Enlace |
+|---|---|---|---|---|---|---|
+| 5 | **Tlaquepaque** (límite GDL) — El Sauz (Av. Jaime Torres Bodet) | Depto. PB · 2 rec · 1 baño · 1 estac. · 56 m² const. | 1,499,000 | **Tren L1** (España / Santuario Mártires / Isla Raza, pocas cuadras de Colón) | **SÍ** (Infonavit, Cofinavit, bancario) | [Ver en Inmuebles24](https://www.inmuebles24.com/propiedades/clasificado/veclappa-bonito-departamento-en-el-sauz-listo-para-que-lo-151746226.html) |
+| 6 | **Guadalajara** — U.H. Miravalle | Depto. 1er nivel · 2 rec *(tarjeta dice 1)* · 52 m² | 1,040,000 | **Mi Macro Calzada** (Fray Angélico / Esculturas, 1–5 min a pie) | **SÍ** (Infonavit, bancario) | [Ver en Vivanuncios](https://www.vivanuncios.com.mx/a-venta-departamento/unidad-habitacional-miravalle/colonia-miravalle-departamento-en-venta-ubicado-en-1er-nivel/150662735) |
+| 7 | **Guadalajara** — Infonavit Estadio / Independencia (Monte Everest 3144) | Depto. 3er nivel remodelado (trato directo) · 2 rec · 1 baño · 54 m² const. | 1,500,000 | **Mi Macro Calzada** (Monumental) y **Mi Macro Periférico** (Independencia Nte) | **SÍ** (cualquier crédito, libre de gravamen) | [Ver en Inmuebles24](https://www.inmuebles24.com/propiedades/clasificado/veclappa-departamento-en-venta-en-infonavit-estadio-151070149.html) |
+| 8 | **Tonalá** — Col. Jalisco (Av. La Barca 204) | Depto. nuevo (piso 5, coto con seguridad) · 2 rec · 1 baño · 57 m² const. | 1,410,000 | **Mi Macro Periférico** (estación Jalisco, pocas cuadras de Periférico Ote) | **SÍ** (Infonavit, bancario) | [Ver en Inmuebles24](https://www.inmuebles24.com/propiedades/clasificado/veclapin-departamento-nuevo-en-tonala-aplica-credito-infonavit-151718165.html) |
+| 9 | **Tonalá** — Lomas de La Soledad (Av. Malecón / Circuito Malecón) | Depto. 4to nivel · 2 rec + alcoba · 1 baño · 1 estac. · 61 m² const. | 1,250,000 | **Mi Macro Periférico** (Zalatitán) y **Tren L3** (Central / Lázaro Cárdenas) | **SÍ** (cualquier crédito) | [Ver en Inmuebles24](https://www.inmuebles24.com/propiedades/clasificado/veclapin-departamento-en-venta-la-soledad-tonala-jalisco-151622017.html) |
+| 10 | **Tlajomulco** — Lomas de Tejeda / Mirador de los Encinos (Carr. a Unión del Cuatro S/N) | Casa dúplex nueva (mod. Verona) · 2 rec · 1 baño · 1 estac. · 50 m² const. | 872,000 PA / 963,000 PB | **Tren L4** (anuncio dice *"a pie de la nueva línea 4"*; verificar estación en Maps) | **SÍ** (Infonavit, Fovissste, Unamos Créditos) | [Ver en Inmuebles24](https://www.inmuebles24.com/propiedades/clasificado/veclcain-casas-duplex-en-venta-en-mirador-de-los-encinos-151061196.html) |
+
+---
+
+## 3. Otras opciones cerca de Tren o Macro (preguntar si aceptan Infonavit)
+
+Estas **10 opciones** son ventas formales bien conectadas a Tren Ligero o Mi Macro. Hay que confirmar con el vendedor si aceptan Infonavit.
+
+| # | Municipio y colonia | Tipo y tamaño | Precio (MXN) | Transporte cercano | Notas | Enlace |
+|---|---|---|---|---|---|---|
+| 11 | **Tlaquepaque** — Hacienda de Vidrios (Av. Pemex 260) | Depto. 3er piso (coto privado, trato directo) · 2 rec · 1 baño | 1,395,000 | **Tren L3 (Central de Autobuses)** a 4 cuadras según anuncio | La ficha no especifica los m² reales (captura errónea "1 m²") | [Ver en Inmuebles24](https://www.inmuebles24.com/propiedades/clasificado/veclappa-venta-de-departamento-3er-piso-en-hacienda-de-vidrio-151388114.html) |
+| 12 | **Guadalajara** — Col. Reforma (**Distrito Abasolo**) | Depto. preventa (sin elevador) · 1 rec · 1 baño · 31.88 m² const. | 1,390,000 *(1,150,000 solo 90% contado)* | ~600 m de Av. Revolución y ~1.3 km de **Tren L3 (CUCEI)** | Entrega aprox. marzo 2027 | [Ver en Mercado Libre](https://departamento.mercadolibre.com.mx/MLM-6685335678-espectacular-departamento-aprovecha-a-precio-de-preventa-_JM) |
+| 13 | **Zapopan** — Misión de San Isidro / Villas Mirador (Av. Valle de San Isidro 1326 int. 7) | Casa 1 planta · 2 rec · 1 baño · 1 estac. · 45 m² const. / 60 m² terr. | 1,495,000 | **Mi Macro Periférico (San Isidro)** | — | [Ver en Inmuebles24](https://www.inmuebles24.com/propiedades/clasificado/veclcain-casa-en-venta-en-villas-mirador-en-mision-de-san-151671898.html) |
+| 14 | **Guadalajara** — Col. Libertad (Calle Félix Parra 2792) | Depto. · 2 rec + alcoba/estudio · 1 baño · 1 estac. · 65 m² const. | 1,500,000 | **Tren L2** (San Jacinto / San Andrés, ~10 min a pie) y ~2.2 km de **L3 (Río Nilo)** | Venta tradicional vía inmobiliaria | [Ver en Inmuebles24](https://www.inmuebles24.com/propiedades/clasificado/veclapin-departamento-en-venta-en-col.-libertad-guadalajara-151716509.html) · [Espejo Vivanuncios](https://www.vivanuncios.com.mx/a-venta-departamento/libertad/departamento-en-venta-en-col-libertad-guadalajara-jal/151716525) |
+| 15 | **Guadalajara** — Balcones de Oblatos (Av. Plutarco Elías Calles 1922) | Depto. · 2 rec + estudio · 1 baño · 1 estac. · 68 m² const. | 1,385,000 | **Tren L2** (Oblatos / Cristóbal de Oñate / Tetlán) | Cerca de Gran Terraza Oblatos | [Ver en Inmuebles24](https://www.inmuebles24.com/propiedades/clasificado/veclapin-departamento-en-venta-balcones-de-oblatos-151671701.html) |
+| 16 | **Guadalajara** — Fracc. San Rafael | Depto. piso 4 · 2 rec · 54 m² | 1,420,000 | **Tren L3** (Revolución / Río Nilo) y **L2** (San Jacinto), ~15–20 min a pie | Revisar descripción completa | [Ver en Vivanuncios](https://www.vivanuncios.com.mx/a-venta-departamento/guadalajara/departamento-fraccionamiento-san-rafael/151436913) |
+| 17 | **Guadalajara** — Jardines de los Poetas | Depto. PB · 2 rec · 74 m² const. | 1,400,000 | **Tren L3** (Revolución / Río Nilo) y **L2** (San Jacinto / Tetlán), ~15–20 min a pie | Buen tamaño en planta baja | [Ver en Mercado Libre](https://departamento.mercadolibre.com.mx/MLM-6625689868-departamento-en-jardines-de-los-poetas-guadalajara-_JM) |
+| 18 | **Guadalajara** — U.H. Infonavit Estadio (PB) | Depto. PB · 2 rec · 60 m² | 1,480,000 | **Mi Macro Calzada** (San Patricio / Estadio Jalisco, 5–10 min a pie) | *"Infonavit"* en el nombre es solo la colonia | [Ver en Vivanuncios](https://www.vivanuncios.com.mx/a-venta-departamento/unidad-habitacional-infonavit-estadio/infonavit-estadio-bonito-departamento-en-venta-en-planta-baja/150673112) |
+| 19 | **Guadalajara** — San Juan de Dios (**Loft Lotu**) | Loft preventa piso 4 (elevador) · 1 rec · 1 baño · 33 m² const. | 1,250,000 | **Tren L2** y **Mi Macro Calzada** (San Juan de Dios, ~5 min) | Enfoque inversión; entrega nov 2026 | [Ver en Mercado Libre](https://departamento.mercadolibre.com.mx/MLM-6271100826-departamento-tipo-loft-en-preventa-lotu-san-juan-de-dios-_JM) |
+| 20 | **Tonalá** — Loma Dorada (Loma Atemajac Ote. 319) | Depto. 2do nivel (20 años) · 2 rec · 1 baño · 1 estac. · 53 m² const. | 1,130,000 | ~2.5 km al este de **Tren L3 (Río Nilo)** | Cabecera marca 2 baños, descripción dice 1 | [Ver en Inmuebles24](https://www.inmuebles24.com/propiedades/clasificado/veclapin-super-depa-en-loma-dorada-151266399.html) |
+
+---
+
+## 4. Opciones periféricas (lejos de Tren / Macro)
+
+Estas **10 opciones** quedan retiradas de Tren Ligero y Mi Macro (requieren camión alimentador de 15–20+ min o traslados largos con tráfico). Se guardan como respaldo por si en el futuro tienes carro.
+
+### Zapopan periférico (5)
+
+| # | Colonia | Tipo y tamaño | Precio (MXN) | Infonavit | Enlace |
+|---|---|---|---|---|---|
+| 21 | Valle de los Molinos | Depto. PB · 3 rec · 45 m² const. | 1,099,000 | **SÍ** | [Ver en Mercado Libre](https://departamento.mercadolibre.com.mx/MLM-6146714754-departamento-tres-recamaras-_JM) |
+| 22 | Valle de los Molinos | Depto. PB · 2 rec · 67 m² const. | 895,000 | Preguntar | [Ver en Mercado Libre](https://departamento.mercadolibre.com.mx/MLM-6097909814-departamento-en-venta-en-planta-baja-valle-de-los-molinos-zapopan-_JM) |
+| 23 | Colinas de Tesistán (Almaterra) | Depto. · 2 rec · 48 m² const. | 1,111,082 | Preguntar | [Ver en Mercado Libre](https://departamento.mercadolibre.com.mx/MLM-3837852173-departamento-en-venta-en-colinas-de-tesistan-_JM) |
+| 24 | Fracc. Albaterra | Casa · 2 rec · 62 m² const. | 1,295,400 | Preguntar | [Ver en Mercado Libre](https://casa.mercadolibre.com.mx/MLM-6471155596-casa-en-venta-en-fraccionamiento-albaterra-_JM) |
+| 25 | Valle de los Molinos (Circuito Obsidiana) | Casa en condominio · 2 rec · 65 m² const. | 1,438,200 | Preguntar | [Ver en Mercado Libre](https://casa.mercadolibre.com.mx/MLM-6537265216-casa-en-condominio-en-venta-en-fraccionamiento-valle-de-los-molinos-_JM) |
+
+### Tlaquepaque periférico (5)
+
+| # | Colonia | Tipo y tamaño | Precio (MXN) | Infonavit | Enlace |
+|---|---|---|---|---|---|
+| 26 | Fracc. Villa Fontana | Casa 1 planta · 2 rec · 52 m² const. / 72 m² terr. | 1,142,500 | **SÍ** (Infonavit / Fovissste) | [Ver en Mercado Libre](https://casa.mercadolibre.com.mx/MLM-6287275014-casa-en-venta-52-m2-fraccionamiento-villa-fontana-tlaquepaque-_JM) |
+| 27 | Valle Verde / Valle de los Pinos | Casa · 2 rec · 71 m² const. | 1,484,100 | **SÍ** (#CreditoInfonavit) | [Ver en Mercado Libre](https://casa.mercadolibre.com.mx/MLM-3809024967-casa-en-venta-71-m2-valle-de-los-pinos-valle-verde-san-pedro-tlaquepaque-_JM) |
+| 28 | Parques de la Victoria | Casa 1 planta · 2 rec · 58 m² const. / 76.5 m² terr. | 1,290,000 | Preguntar | [Ver en Mercado Libre](https://casa.mercadolibre.com.mx/MLM-3890841289-casa-en-san-juan-_JM) |
+| 29 | Villa Fontana (esquina) | Casa · 3 rec · 71 m² const. | 1,480,000 | Preguntar | [Ver en Mercado Libre](https://casa.mercadolibre.com.mx/MLM-5834995592-casa-en-venta-col-villa-fontana-tlaquepaque-jal-_JM) |
+| 30 | Tateposco (Resid. El Roble) | Depto. · 2 rec · 48 m² const. | 1,277,706 | Preguntar | [Ver en Mercado Libre](https://departamento.mercadolibre.com.mx/MLM-3575167777-departamento-en-venta-48m2-residencial-el-roble-carr-libre-a-zapotlanejo-_JM) |
+
+---
+
+## 5. ⚠️ Remates bancarios, cesiones de derechos y "solo contado" (NO aceptan Infonavit)
+
+> [!WARNING]
+> **Ninguna de estas 13 opciones acepta Infonavit ni crédito bancario.** Todas exigen **pago de contado (recursos propios)**. En remates y cesiones casi nunca puedes entrar a ver el inmueble, la entrega tarda meses o años, y en propiedades **ocupadas / invadidas** el desalojo puede tomar años y generar gastos extra de abogados.
+
+| # | Municipio, colonia y calle | Tipo y tamaño | Precio (MXN) | Cercanía a Av. Revolución / L3 | Estatus legal / forma de pago | Enlace |
+|---|---|---|---|---|---|---|
+| 31 | **GDL** — Col. Atlas (Río Volga 1424) | Casa (depto PB + loft PA) · 2 rec · 2 baños · 72 m² const. | 1,400,000 | ~600 m de Av. Revolución, entre L3 CUCEI y Revolución | **Solo recursos propios** (venta vía RE/MAX, no es remate judicial) | [Ver en Mercado Libre](https://casa.mercadolibre.com.mx/MLM-3712008113-casa-en-venta-_JM) |
+| 32 | **GDL** — Quinta Velarde (Priv. Violeta 817) | Casa · 3 rec · 3 baños · 1 estac. · 185 m² const. / 185 m² terr. | 650,000 – 680,500 | Entre L3 CUCEI y Revolución, cerca de Forum Tlaquepaque | **Remate bancario** / cesión de derechos adjudicatarios (prometen 3–5 meses) | [Ver a 650k](https://www.inmuebles24.com/propiedades/clasificado/veclcain-excelente-propiedad-ubicada-en-priv.-violeta-817-150884891.html) · [Ver a 680.5k](https://www.inmuebles24.com/propiedades/clasificado/veclcain-se-vende-casa-en-quinta-velarde-guadalajara-jalisco-151397501.html) |
+| 33 | **GDL** — Col. San Andrés (José María Verea) | Casa · 3 rec · 1.5 baños · 2 estac. · 143 m² const. / 163 m² terr. | 650,000 | Colinda con San Rafael; ~1.8 km al norte de L3 Río Nilo | **Remate** / garantía inmobiliaria, cesión de derechos ante notario | [Ver en Inmuebles24](https://www.inmuebles24.com/propiedades/clasificado/veclcain-casa-en-venta-ensan-andres-guadalajara-jal.-150836468.html) |
+| 34 | **Tonalá** — Loma Dorada Delegación A (Loma Sombreada 8290) | Casa · 4 rec · 2.5 baños · 2 estac. · 115 m² const. / 115 m² terr. | 720,000 | Colinda con Jardines del Nilo; ~2.0 km de L3 Río Nilo | **Remate** / cesión de derechos ante notario (prometen ~20 semanas hábiles) | [Ver en Inmuebles24](https://www.inmuebles24.com/propiedades/clasificado/veclcain-venta-de-preciosa-propiedad-ubicada-en-loma-dorada-151755137.html) |
+| 35 | **Tonalá** — Loma Dorada Ejidal (Loma Tinguindín Pte. 308-B) | Casa PB · 2 rec · 1 baño · 1 estac. · 63 m² terr. | 480,000 | ~2.3 km de L3 Río Nilo | **Invadida / ocupada**, solo contado | [Ver en Inmuebles24](https://www.inmuebles24.com/propiedades/clasificado/veclcain-se-vende-casa-interes-social-53871807.html) |
+| 36 | **Tlaquepaque** — Lomas de San Pedrito (Azcapotzalco 731 int. 5) | Casa 3 niveles (3ro obra negra) · 3 rec · 1.5 baños · 74 m² const. / 66 m² terr. | 1,100,000 | ~1.5 km de L3 Central de Autobuses | **Ocupada**, solo contado | [Ver en Inmuebles24](https://www.inmuebles24.com/propiedades/clasificado/veclcain-casa-en-tres-niveles-con-superficie-de-terreno-de-66-150071758.html) |
+| 37 | **Tlaquepaque** — Colonial Tlaquepaque (Azcapotzalco 757 int. 29) | Casa 2 niveles · 2 rec · 1 baño · 60 m² const. / 62.3 m² terr. | 820,000 | ~1.5 km de L3 Central de Autobuses | **Ocupada**, solo contado | [Ver en Inmuebles24](https://www.inmuebles24.com/propiedades/clasificado/veclcain-casa-con-superficie-de-62.30-m-sup2--en-150079711.html) |
+| 38 | **GDL** — U.H. Los Arrayanes (Adalberto Navarro Sánchez 1065) | Casa 2 niveles · 3 rec · 2 baños · 1 estac. · 140 m² const. / 89 m² terr. | 600,000 *(570,000 en ficha alterna)* | ~2.5 km al norte de L3 Río Nilo | **Remate bancario** / cesión de derechos adjudicatarios (3–5 meses según ficha alterna) | [Ver en Inmuebles24](https://www.inmuebles24.com/propiedades/clasificado/veclcain-adalberto-navarro-sanchez-1065-los-arrayanes-44766-150567363.html) |
+| 39 | **Tlaquepaque** — Col. La Duraznera (Priv. Frailes 160) | Casa 2 niveles · 2 rec · 2.5 baños · 1 estac. · 80 m² const. / 77.94 m² terr. | 990,000 | ~3 km al sur de L3 Tlaquepaque Centro | **Propiedad ejidal**, solo contado (no es remate judicial) | [Ver en Inmuebles24](https://www.inmuebles24.com/propiedades/clasificado/veclcain-la-duraznera-casa-ejidal-en-venta-151695790.html) |
+| 40 | **Tlaquepaque** — Col. Las Juntitas (Calle Libertad 84) | Casa 1 nivel · 3 rec · 1 baño · 113 m² const. / 126 m² terr. | 1,200,000 | ~3.2 km de L3 Tlaquepaque Centro | **Ocupada + ejido San Pedro**, solo contado | [Ver en Inmuebles24](https://www.inmuebles24.com/propiedades/clasificado/veclcain-casa-con-superficie-de-126-m-en-calle-libertad-las-150079332.html) |
+| 41 | **Tlaquepaque** — Balcones de Santa María (Calle 5070 #14) | Casa dúplex PA a estrenar · 2 rec · 1 baño · 1 estac. · 45 m² | 1,150,000 | Zona sur de Tlaquepaque | **Solo pago de contado** | [Ver en Inmuebles24](https://www.inmuebles24.com/propiedades/clasificado/veclcain-oportunidad-de-inversion-casa-duplex-en-planta-alta-151377182.html) |
+| 42 | **GDL** — Fracc. Jardines del Country | Casa | 720,000 | Zona norte/centro GDL (fuera de Revolución) | **Adjudicación** | [Ver en Vivanuncios](https://www.vivanuncios.com.mx/a-venta-casa/fraccionamiento-jardines-del-country/hermosa-y-amplia-casa-en-jardines-del-country-gdl-jalisco/151854415) |
+| 43 | **GDL** — Chapalita | Casa | 1,000,000 | Cerca de Plaza del Sol | **Recuperación bancaria** | [Ver en Vivanuncios](https://www.vivanuncios.com.mx/a-venta-casa/chapalita/bellisima-y-espaciosa-propiedad-ubicada-en-guadalajara-jalisco/151793954) |
+
+---
+
+## 6. Referencia de precios reales mínimos en colonias bonitas (> 1.5M MXN)
+
+Precios de entrada reales (sin remates bancarios ni "solo contado") verificados durante la búsqueda:
+
+| Zona | Colonia | Precio mínimo visto (MXN) | Qué tipo de inmueble |
+|---|---|---|---|
+| **Cerca de Plaza del Sol** | Las Águilas, La Calma, Paseos del Sol, Loma Bonita, Parques del Bosque | 1,900,000 – 3,000,000+ | Deptos. pequeños o cotos antiguos (abajo de 1.5M casi todo es remate) |
+| **Corredor Revolución / L3** | El Rosario (junto a L3 Río Nilo) | 1,630,000 | Depto. 2 rec, 55 m² |
+| **Corredor Revolución / L3** | Camichines Alborada / Lomas de San Pedrito | 1,630,900 – 1,696,000 | Deptos. nuevos 2 rec, 51–55 m² |
+| **Corredor Revolución / L3** | San Carlos | 2,257,000 (depto) / 3,500,000 (casa) | Depto. 2 rec, 64 m² |
+| **Corredor Revolución / L3** | Jardines de la Paz | 2,330,000 | Planta alta 2 rec + local comercial en PB |
+| **Corredor Revolución / L3** | Atlas | 2,400,000 (depto) / 2,790,000 (casa) | Depto. 2 rec, 63 m² (Torre Ámbar) / casa 120 m² terr. |
+| **Corredor Revolución / L3** | Quinta Velarde | 2,600,000 (depto) / 5,500,000 (casa) | Depto. 2 rec, 59 m² (Torre Principia Living) |
+| **Corredor Revolución / L3** | Olímpica | 2,650,000 | Casa 2 rec, 110 m² |
+| **Corredor Revolución / L3** | Jardines de San Francisco | 2,750,000 | Casa 5 rec, 164 m² |
+| **Corredor Revolución / L3** | Jardines del Nilo | 4,586,000 | Casa en coto, 3 rec, 120 m² |
+| **Corredor Revolución / L3** | Tlaquepaque Centro | 4,890,000 | Casa 6 rec, 400 m² |
+
+---
+
+## 7. Búsquedas completas verificadas (para seguir revisando)
+
+- **Mercado Libre (≤ 1.5M MXN):** [Guadalajara](https://inmuebles.mercadolibre.com.mx/venta/jalisco/guadalajara/_PriceRange_0MXN-1500000MXN) · [Zapopan](https://inmuebles.mercadolibre.com.mx/venta/jalisco/zapopan/_PriceRange_0MXN-1500000MXN) · [Tlaquepaque](https://inmuebles.mercadolibre.com.mx/venta/jalisco/tlaquepaque/_PriceRange_0MXN-1500000MXN)
+- **Vivanuncios (≤ 1.5M MXN):** [Guadalajara](https://www.vivanuncios.com.mx/s-venta-inmuebles/guadalajara/v1c1097l14822p1?pr=pesos,0,1500000) · [Casas en ZMG](https://www.vivanuncios.com.mx/s-casas-en-venta/guadalajara-y-zona-metro/v1c1293l10567p1?pr=pesos,0,1500000) · [Tlaquepaque (todos)](https://www.vivanuncios.com.mx/s-venta-inmuebles/tlaquepaque/v1c1097l14826p1)
+- **Nota de portales:** Lamudi y Propiedades.com bloquearon con verificación anti-bot; Inmuebles24, Vivanuncios y Mercado Libre funcionaron sin problema.
+
+---
+
+## 8. Checklist rápido antes de visitar o apartar
+
+- [ ] **Precalifícate en Mi Cuenta Infonavit:** revisa tu monto exacto (tradicional y también **Cofinavit**, por si puedes subir el presupuesto a 1.8–2.1M MXN).
+- [ ] **Confirma 3 cosas por mensaje antes de ir:** ¿Aceptan crédito Infonavit tradicional? ¿Está libre de gravamen y con escrituras al corriente? ¿Cuánto calculan de gastos de escrituración?
+- [ ] **Aparta 5% a 10% extra** del precio para gastos notariales, avalúo e impuestos.
+- [ ] **Mide en Google Maps** el tiempo caminando de la dirección exacta a la estación de Tren o Macro (sobre todo en **Lomas de Tejeda L4**, **La Tuzanía** y **Hacienda de Vidrios**).
+- [ ] **Camina la colonia en la tarde/noche** antes de decidir, para validar si el ambiente te gusta más que tu zona actual.
+- [ ] **Si revisas algún remate bancario:** nunca des anticipo sin ver el expediente judicial real (juzgado, número de expediente y comprobación de que la empresa sea titular de los derechos).
