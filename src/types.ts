@@ -39,7 +39,14 @@ export type UserPropertyStatus =
   | 'visited'
   | 'discarded'
 
-export type PortalName = 'Inmuebles24' | 'Vivanuncios' | 'Mercado Libre'
+export type PortalName =
+  | 'Inmuebles24'
+  | 'Vivanuncios'
+  | 'Mercado Libre'
+  | 'Casas y Terrenos'
+  | 'Segundamano'
+  | 'Facebook Marketplace'
+  | 'Desarrolladora'
 
 export interface PropertyLink {
   label: string
@@ -87,7 +94,12 @@ export interface MarketReference {
 
 export interface PortalSearchLink {
   id: string
-  portal: 'Mercado Libre' | 'Vivanuncios'
+  portal:
+    | 'Mercado Libre'
+    | 'Vivanuncios'
+    | 'Facebook Marketplace'
+    | 'Casas y Terrenos'
+    | 'Segundamano'
   scope: string
   label: string
   url: string

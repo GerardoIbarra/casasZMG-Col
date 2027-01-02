@@ -26,8 +26,16 @@ export function ChecklistAndPortalsView({
   ).length
   const pct = Math.round((completedCount / CHECKLIST_ITEMS.length) * 100)
 
-  const mlLinks = PORTAL_SEARCHES.filter((l) => l.portal === 'Mercado Libre')
-  const vvLinks = PORTAL_SEARCHES.filter((l) => l.portal === 'Vivanuncios')
+  const portalGroups = [
+    { key: 'Facebook Marketplace' as const, title: 'Facebook Marketplace (ZMG)' },
+    { key: 'Casas y Terrenos' as const, title: 'Casas y Terrenos (Jalisco)' },
+    { key: 'Segundamano' as const, title: 'Segundamano (Jalisco)' },
+    { key: 'Mercado Libre' as const, title: 'Mercado Libre (≤ 1.5M MXN)' },
+    { key: 'Vivanuncios' as const, title: 'Vivanuncios' },
+  ].map((group) => ({
+    ...group,
+    links: PORTAL_SEARCHES.filter((l) => l.portal === group.key),
+  })).filter((group) => group.links.length > 0)
 
   return (
     <div className="grid grid-cols-1 gap-5 lg:grid-cols-12">
@@ -130,67 +138,37 @@ export function ChecklistAndPortalsView({
             nuevos cada semana.
           </p>
 
-          {/* Mercado Libre */}
-          <div className="mt-4">
-            <h3 className="text-[11px] font-bold uppercase tracking-wide text-slate-500">
-              Mercado Libre (≤ 1.5M MXN)
-            </h3>
-            <div className="mt-2 grid grid-cols-1 gap-2">
-              {mlLinks.map((link) => (
-                <a
-                  key={link.id}
-                  href={link.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group flex items-center justify-between rounded-lg border border-slate-200 bg-slate-50/70 px-3.5 py-2.5 transition-colors hover:border-emerald-700 hover:bg-emerald-50/60"
-                >
-                  <div>
-                    <div className="text-sm font-semibold text-slate-900 group-hover:text-emerald-900">
-                      {link.label}
+          {portalGroups.map((group) => (
+            <div key={group.key} className="mt-4">
+              <h3 className="text-[11px] font-bold uppercase tracking-wide text-slate-500">
+                {group.title}
+              </h3>
+              <div className="mt-2 grid grid-cols-1 gap-2">
+                {group.links.map((link) => (
+                  <a
+                    key={link.id}
+                    href={link.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group flex items-center justify-between rounded-lg border border-slate-200 bg-slate-50/70 px-3.5 py-2.5 transition-colors hover:border-emerald-700 hover:bg-emerald-50/60"
+                  >
+                    <div>
+                      <div className="text-sm font-semibold text-slate-900 group-hover:text-emerald-900">
+                        {link.label}
+                      </div>
+                      <div className="text-[11px] text-slate-500">
+                        {link.portal} · {link.scope}
+                      </div>
                     </div>
-                    <div className="text-[11px] text-slate-500">
-                      {link.portal} · {link.scope}
-                    </div>
-                  </div>
-                  <ArrowSquareOut
-                    size={16}
-                    className="text-slate-400 group-hover:text-emerald-700"
-                  />
-                </a>
-              ))}
+                    <ArrowSquareOut
+                      size={16}
+                      className="text-slate-400 group-hover:text-emerald-700"
+                    />
+                  </a>
+                ))}
+              </div>
             </div>
-          </div>
-
-          {/* Vivanuncios */}
-          <div className="mt-4">
-            <h3 className="text-[11px] font-bold uppercase tracking-wide text-slate-500">
-              Vivanuncios
-            </h3>
-            <div className="mt-2 grid grid-cols-1 gap-2">
-              {vvLinks.map((link) => (
-                <a
-                  key={link.id}
-                  href={link.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group flex items-center justify-between rounded-lg border border-slate-200 bg-slate-50/70 px-3.5 py-2.5 transition-colors hover:border-emerald-700 hover:bg-emerald-50/60"
-                >
-                  <div>
-                    <div className="text-sm font-semibold text-slate-900 group-hover:text-emerald-900">
-                      {link.label}
-                    </div>
-                    <div className="text-[11px] text-slate-500">
-                      {link.portal} · {link.scope}
-                    </div>
-                  </div>
-                  <ArrowSquareOut
-                    size={16}
-                    className="text-slate-400 group-hover:text-emerald-700"
-                  />
-                </a>
-              ))}
-            </div>
-          </div>
+          ))}
         </div>
 
         {/* Anti-bot portal note */}
