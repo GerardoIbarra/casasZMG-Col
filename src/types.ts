@@ -3,6 +3,7 @@ export type PropertyCategory =
   | 'infonavit-transit'
   | 'transit-ask'
   | 'peripheral'
+  | 'houses-open'
   | 'cash-only'
 
 export type InfonavitStatus = 'confirmed' | 'ask' | 'no'
@@ -120,6 +121,7 @@ export interface SearchProfile {
   totalCount: number
   formalCount: number
   cashOnlyCount: number
+  openHousesCount: number
   generalNote: string
   cashOnlyWarning: string
   portalNote: string

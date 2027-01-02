@@ -6,6 +6,7 @@ import {
   SquaresFour,
   X,
 } from '@phosphor-icons/react'
+import { MAX_CATALOG_PRICE } from '../data/catalog'
 import type {
   CatalogViewMode,
   FilterState,
@@ -31,11 +32,12 @@ interface FilterBarProps {
 }
 
 const CATEGORIES: { value: 'all' | PropertyCategory; label: string }[] = [
-  { value: 'all', label: 'Todas (43)' },
+  { value: 'all', label: 'Todas' },
   { value: 'top', label: 'Top recomendadas' },
   { value: 'infonavit-transit', label: 'Tren + Infonavit' },
   { value: 'transit-ask', label: 'Tren · Preguntar' },
   { value: 'peripheral', label: 'Periféricas' },
+  { value: 'houses-open', label: 'Casas (sin tope)' },
   { value: 'cash-only', label: 'Remates / Contado' },
 ]
 
@@ -83,7 +85,7 @@ export function FilterBar({
     filters.infonavit !== 'all' ||
     filters.transitLine !== 'all' ||
     filters.propertyType !== 'all' ||
-    filters.maxPrice < 1_500_000 ||
+    filters.maxPrice < MAX_CATALOG_PRICE ||
     filters.favoritesOnly ||
     filters.sort !== 'catalog'
 
@@ -133,6 +135,24 @@ export function FilterBar({
               className="h-4 w-4 rounded border-slate-300 accent-emerald-700"
             />
             <span>Solo ventas formales (ocultar remates)</span>
+          </label>
+
+          <label className="inline-flex cursor-pointer items-center gap-2 rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-xs font-semibold text-slate-800 select-none hover:bg-slate-100">
+            <input
+              type="checkbox"
+              checked={filters.maxPrice === 1_500_000}
+              onChange={(e) =>
+                onChange({
+                  maxPrice: e.target.checked ? 1_500_000 : MAX_CATALOG_PRICE,
+                  category:
+                    e.target.checked && filters.category === 'houses-open'
+                      ? 'all'
+                      : filters.category,
+                })
+              }
+              className="h-4 w-4 rounded border-slate-300 accent-emerald-700"
+            />
+            <span>Solo ≤ $1.5M</span>
           </label>
 
           {showViewToggle && onViewModeChange && (
@@ -209,7 +229,9 @@ export function FilterBar({
                   }`}
                 />
               )}
-              <span>{cat.label}</span>
+              <span>
+                {cat.value === 'all' ? `${cat.label} (${totalCount})` : cat.label}
+              </span>
             </button>
           )
         })}
@@ -305,15 +327,17 @@ export function FilterBar({
           <span className="flex items-center justify-between text-[11px] font-medium text-slate-600">
             <span>Precio máx.</span>
             <span className="font-mono font-semibold text-emerald-800 tabular-nums">
-              {formatCompactMxn(filters.maxPrice)}
+              {filters.maxPrice >= MAX_CATALOG_PRICE
+                ? 'Sin tope'
+                : formatCompactMxn(filters.maxPrice)}
             </span>
           </span>
           <div className="flex h-[30px] items-center">
             <input
               type="range"
-              min={480_000}
-              max={1_500_000}
-              step={20_000}
+              min={500_000}
+              max={MAX_CATALOG_PRICE}
+              step={250_000}
               value={filters.maxPrice}
               onChange={(e) =>
                 onChange({ maxPrice: Number(e.target.value) })

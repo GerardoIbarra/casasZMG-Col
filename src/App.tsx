@@ -15,7 +15,12 @@ import { PropertyDetailDrawer } from './components/PropertyDetailDrawer'
 import { PropertyTable } from './components/PropertyTable'
 import { TopNav } from './components/TopNav'
 import { ZmgMapView } from './components/ZmgMapView'
-import { CHECKLIST_ITEMS, PROPERTIES, SEARCH_PROFILE } from './data/catalog'
+import {
+  CHECKLIST_ITEMS,
+  MAX_CATALOG_PRICE,
+  PROPERTIES,
+  SEARCH_PROFILE,
+} from './data/catalog'
 import { useBuyerState } from './hooks/useBuyerState'
 import type {
   ActiveTab,
@@ -33,7 +38,7 @@ const DEFAULT_FILTERS: FilterState = {
   infonavit: 'all',
   transitLine: 'all',
   propertyType: 'all',
-  maxPrice: 1_500_000,
+  maxPrice: MAX_CATALOG_PRICE,
   favoritesOnly: false,
   sort: 'catalog',
 }
@@ -75,13 +80,15 @@ export default function App() {
     if (filters.infonavit === 'confirmed' && filters.category === 'all')
       return 'confirmed'
     if (filters.infonavit === 'ask' && filters.category === 'all') return 'ask'
+    if (filters.category === 'houses-open' && filters.infonavit === 'all')
+      return 'houses-open'
     if (filters.category === 'cash-only' && filters.infonavit === 'all')
       return 'cash-only'
     return null
   }, [filters])
 
   const handleQuickFilter = (
-    key: 'top' | 'confirmed' | 'ask' | 'cash-only',
+    key: 'top' | 'confirmed' | 'ask' | 'houses-open' | 'cash-only',
   ) => {
     if (activeQuickFilter === key) {
       resetFilters()
@@ -93,6 +100,8 @@ export default function App() {
       setFilters({ ...DEFAULT_FILTERS, infonavit: 'confirmed' })
     } else if (key === 'ask') {
       setFilters({ ...DEFAULT_FILTERS, infonavit: 'ask' })
+    } else if (key === 'houses-open') {
+      setFilters({ ...DEFAULT_FILTERS, category: 'houses-open' })
     } else {
       setFilters({ ...DEFAULT_FILTERS, category: 'cash-only' })
     }

@@ -79,6 +79,15 @@ export const CATEGORY_META: Record<
     pinColor: '#B45309',
     dotClass: 'bg-amber-700',
   },
+  'houses-open': {
+    label: 'Casas (sin tope)',
+    shortLabel: 'Casa >$1.5M',
+    description:
+      'Casas formales verificadas en colonias deseadas sin límite de presupuesto (sin remates ni solo contado).',
+    badgeClass: 'bg-indigo-50 text-indigo-800 border-indigo-200',
+    pinColor: '#4338CA',
+    dotClass: 'bg-indigo-700',
+  },
   'cash-only': {
     label: 'Remates / Contado',
     shortLabel: 'Solo contado',

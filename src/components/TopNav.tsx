@@ -72,7 +72,7 @@ export function TopNav({
               casasZMG
             </span>
             <span className="hidden font-mono text-[11px] font-medium text-slate-500 sm:inline tabular-nums">
-              ≤ $1.5M MXN · Dic 2026
+              ZMG · ≤$1.5M + sin tope
             </span>
           </span>
         </button>

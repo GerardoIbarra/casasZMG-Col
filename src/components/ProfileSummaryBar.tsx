@@ -5,6 +5,7 @@ import {
   CaretUp,
   CheckCircle,
   CurrencyDollar,
+  House,
   HouseLine,
   IdentificationCard,
   Question,
@@ -20,7 +21,9 @@ import { formatMxn } from '../utils/format'
 interface ProfileSummaryBarProps {
   properties: Property[]
   activeQuickFilter: string | null
-  onQuickFilter: (key: 'top' | 'confirmed' | 'ask' | 'cash-only') => void
+  onQuickFilter: (
+    key: 'top' | 'confirmed' | 'ask' | 'houses-open' | 'cash-only',
+  ) => void
 }
 
 export function ProfileSummaryBar({
@@ -35,6 +38,9 @@ export function ProfileSummaryBar({
     (p) => p.infonavitStatus === 'confirmed',
   ).length
   const askCount = properties.filter((p) => p.infonavitStatus === 'ask').length
+  const openHousesCount = properties.filter(
+    (p) => p.category === 'houses-open',
+  ).length
   const cashOnlyCount = properties.filter(
     (p) => p.category === 'cash-only',
   ).length
@@ -73,7 +79,7 @@ export function ProfileSummaryBar({
   ]
 
   const kpis: {
-    key: 'top' | 'confirmed' | 'ask' | 'cash-only'
+    key: 'top' | 'confirmed' | 'ask' | 'houses-open' | 'cash-only'
     label: string
     sub: string
     count: number
@@ -84,7 +90,7 @@ export function ProfileSummaryBar({
     {
       key: 'top',
       label: 'Top recomendadas',
-      sub: 'Mejor equilibrio zona + tren',
+      sub: 'Mejor equilibrio ≤ $1.5M',
       count: topCount,
       icon: Star,
       accent: 'text-emerald-700 bg-emerald-50',
@@ -93,7 +99,7 @@ export function ProfileSummaryBar({
     {
       key: 'confirmed',
       label: 'Infonavit confirmado',
-      sub: '6 con tren + 3 periféricas',
+      sub: 'Incluye casas y deptos',
       count: confirmedCount,
       icon: CheckCircle,
       accent: 'text-sky-700 bg-sky-50',
@@ -107,6 +113,15 @@ export function ProfileSummaryBar({
       icon: Question,
       accent: 'text-slate-700 bg-slate-100',
       activeRing: 'border-slate-700 ring-1 ring-slate-700 bg-slate-100/70',
+    },
+    {
+      key: 'houses-open',
+      label: 'Casas sin tope',
+      sub: 'Formales de $2M a $14.5M',
+      count: openHousesCount,
+      icon: House,
+      accent: 'text-indigo-700 bg-indigo-50',
+      activeRing: 'border-indigo-700 ring-1 ring-indigo-700 bg-indigo-50/40',
     },
     {
       key: 'cash-only',
@@ -136,8 +151,9 @@ export function ProfileSummaryBar({
               <span className="font-semibold text-slate-900 tabular-nums">
                 {SEARCH_PROFILE.totalCount} opciones únicas
               </span>{' '}
-              ({SEARCH_PROFILE.formalCount} ventas formales +{' '}
-              {SEARCH_PROFILE.cashOnlyCount} remates / cesiones / solo contado).
+              (43 hasta $1.5M + {SEARCH_PROFILE.openHousesCount} casas sin tope;{' '}
+              {SEARCH_PROFILE.formalCount} ventas formales y{' '}
+              {SEARCH_PROFILE.cashOnlyCount} remates / solo contado).
             </p>
           </div>
 
@@ -183,8 +199,8 @@ export function ProfileSummaryBar({
         </div>
       </div>
 
-      {/* 4 clickable KPI quick filters */}
-      <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+      {/* 5 clickable KPI quick filters */}
+      <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
         {kpis.map((kpi) => {
           const Icon = kpi.icon
           const isActive = activeQuickFilter === kpi.key
