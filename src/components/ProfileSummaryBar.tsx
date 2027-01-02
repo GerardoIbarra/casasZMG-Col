@@ -33,6 +33,9 @@ export function ProfileSummaryBar({
 }: ProfileSummaryBarProps) {
   const [profileExpanded, setProfileExpanded] = useState(false)
 
+  const underBudgetCount = properties.filter(
+    (p) => p.priceMin <= SEARCH_PROFILE.budgetMax,
+  ).length
   const topCount = properties.filter((p) => p.category === 'top').length
   const confirmedCount = properties.filter(
     (p) => p.infonavitStatus === 'confirmed',
@@ -151,8 +154,8 @@ export function ProfileSummaryBar({
               <span className="font-semibold text-slate-900 tabular-nums">
                 {SEARCH_PROFILE.totalCount} opciones únicas
               </span>{' '}
-              (43 hasta $1.5M + {SEARCH_PROFILE.openHousesCount} casas sin tope;{' '}
-              {SEARCH_PROFILE.formalCount} ventas formales y{' '}
+              ({underBudgetCount} hasta $1.5M + {SEARCH_PROFILE.openHousesCount}{' '}
+              casas sin tope; {SEARCH_PROFILE.formalCount} ventas formales y{' '}
               {SEARCH_PROFILE.cashOnlyCount} remates / solo contado).
             </p>
           </div>
