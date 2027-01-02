@@ -390,7 +390,7 @@ export default function App() {
       {toast && (
         <div
           role="status"
-          className="fixed right-4 bottom-4 z-50 flex items-center gap-2 rounded-xl border border-slate-700 bg-slate-900 px-4 py-2.5 text-xs font-medium text-white shadow-lg"
+          className="fixed right-4 bottom-4 z-[1100] flex items-center gap-2 rounded-xl border border-slate-700 bg-slate-900 px-4 py-2.5 text-xs font-medium text-white shadow-lg"
         >
           <span>{toast}</span>
           <button

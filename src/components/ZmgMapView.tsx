@@ -167,7 +167,7 @@ export function ZmgMapView({ properties, onSelectProperty }: ZmgMapViewProps) {
       </div>
 
       {/* Map + Selected preview panel */}
-      <div className="relative overflow-hidden rounded-xl border border-slate-200 bg-white shadow-xs">
+      <div className="relative isolate z-0 overflow-hidden rounded-xl border border-slate-200 bg-white shadow-xs">
         <div
           ref={containerRef}
           className="h-[540px] w-full sm:h-[620px]"
@@ -222,14 +222,20 @@ export function ZmgMapView({ properties, onSelectProperty }: ZmgMapViewProps) {
 
             <div className="mt-2 flex flex-wrap items-center gap-1">
               <Train size={12} className="text-slate-400" />
-              {activeProperty.transitLines.map((line) => (
-                <span
-                  key={line}
-                  className={`rounded px-1.5 py-0.5 text-[10px] font-semibold ${TRANSIT_BADGE_CLASS[line]}`}
-                >
-                  {line}
+              {activeProperty.transitLines.length > 0 ? (
+                activeProperty.transitLines.map((line) => (
+                  <span
+                    key={line}
+                    className={`rounded px-1.5 py-0.5 text-[10px] font-semibold ${TRANSIT_BADGE_CLASS[line]}`}
+                  >
+                    {line}
+                  </span>
+                ))
+              ) : (
+                <span className="rounded bg-slate-100 px-1.5 py-0.5 text-[10px] font-semibold text-slate-500">
+                  Sin línea directa
                 </span>
-              ))}
+              )}
             </div>
             <p className="mt-1 line-clamp-2 text-[11px] text-slate-600">
               {activeProperty.transitRaw}
