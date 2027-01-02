@@ -2,16 +2,20 @@ import { useEffect, useRef, useState } from 'react'
 import L from 'leaflet'
 import {
   ArrowSquareOut,
+  Gavel,
   Info,
   MapPin,
   Path,
+  ShieldWarning,
   Train,
+  Warning,
   X,
 } from '@phosphor-icons/react'
 import { REFERENCE_ANCHORS } from '../data/catalog'
 import type { Property } from '../types'
 import {
   CATEGORY_META,
+  REMATE_BADGE_META,
   TRANSIT_BADGE_CLASS,
   buildTransitRouteUrl,
   formatMxn,
@@ -182,11 +186,30 @@ export function ZmgMapView({ properties, onSelectProperty }: ZmgMapViewProps) {
                   <span className="rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[11px] font-semibold text-slate-700 tabular-nums">
                     #{activeProperty.id}
                   </span>
-                  <span
-                    className={`rounded border px-2 py-0.5 text-[10px] font-semibold ${CATEGORY_META[activeProperty.category].badgeClass}`}
-                  >
-                    {CATEGORY_META[activeProperty.category].label}
-                  </span>
+                  {REMATE_BADGE_META[activeProperty.legalRisk] ? (
+                    <span
+                      className={`inline-flex items-center gap-1 rounded border px-2 py-0.5 text-[10px] ${REMATE_BADGE_META[activeProperty.legalRisk]!.className}`}
+                    >
+                      {REMATE_BADGE_META[activeProperty.legalRisk]!.kind ===
+                      'gavel' ? (
+                        <Gavel size={10} weight="fill" />
+                      ) : REMATE_BADGE_META[activeProperty.legalRisk]!.kind ===
+                        'warning' ? (
+                        <Warning size={10} weight="fill" />
+                      ) : (
+                        <ShieldWarning size={10} weight="fill" />
+                      )}
+                      <span>
+                        {REMATE_BADGE_META[activeProperty.legalRisk]!.label}
+                      </span>
+                    </span>
+                  ) : (
+                    <span
+                      className={`rounded border px-2 py-0.5 text-[10px] font-semibold ${CATEGORY_META[activeProperty.category].badgeClass}`}
+                    >
+                      {CATEGORY_META[activeProperty.category].label}
+                    </span>
+                  )}
                 </div>
                 <h3 className="mt-1 text-sm font-bold text-slate-900">
                   {activeProperty.colony}

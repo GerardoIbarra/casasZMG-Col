@@ -1,8 +1,17 @@
 import { useEffect } from 'react'
-import { ArrowSquareOut, Scales, Trash, X } from '@phosphor-icons/react'
+import {
+  ArrowSquareOut,
+  Gavel,
+  Scales,
+  ShieldWarning,
+  Trash,
+  Warning,
+  X,
+} from '@phosphor-icons/react'
 import type { Property } from '../types'
 import {
   CATEGORY_META,
+  REMATE_BADGE_META,
   TRANSIT_BADGE_CLASS,
   formatMxn,
   getPricePerM2,
@@ -124,11 +133,30 @@ export function CompareModal({
                               <span className="rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[10px] font-semibold text-slate-700 tabular-nums">
                                 #{p.id}
                               </span>
-                              <span
-                                className={`rounded border px-1.5 py-0.5 text-[10px] font-semibold ${CATEGORY_META[p.category].badgeClass}`}
-                              >
-                                {CATEGORY_META[p.category].shortLabel}
-                              </span>
+                              {REMATE_BADGE_META[p.legalRisk] ? (
+                                <span
+                                  className={`inline-flex items-center gap-1 rounded border px-1.5 py-0.5 text-[10px] ${REMATE_BADGE_META[p.legalRisk]!.className}`}
+                                >
+                                  {REMATE_BADGE_META[p.legalRisk]!.kind ===
+                                  'gavel' ? (
+                                    <Gavel size={10} weight="fill" />
+                                  ) : REMATE_BADGE_META[p.legalRisk]!.kind ===
+                                    'warning' ? (
+                                    <Warning size={10} weight="fill" />
+                                  ) : (
+                                    <ShieldWarning size={10} weight="fill" />
+                                  )}
+                                  <span>
+                                    {REMATE_BADGE_META[p.legalRisk]!.label}
+                                  </span>
+                                </span>
+                              ) : (
+                                <span
+                                  className={`rounded border px-1.5 py-0.5 text-[10px] font-semibold ${CATEGORY_META[p.category].badgeClass}`}
+                                >
+                                  {CATEGORY_META[p.category].shortLabel}
+                                </span>
+                              )}
                             </div>
                             <button
                               type="button"

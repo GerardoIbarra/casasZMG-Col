@@ -117,6 +117,38 @@ export const LEGAL_RISK_LABEL: Record<LegalRisk, string> = {
   ocupada: 'Ocupada / invadida',
 }
 
+export const REMATE_BADGE_META: Partial<
+  Record<
+    LegalRisk,
+    { label: string; className: string; kind: 'gavel' | 'warning' | 'cash' }
+  >
+> = {
+  remate: {
+    label: 'REMATE',
+    className:
+      'bg-rose-700 text-white border-rose-800 font-bold tracking-wide uppercase',
+    kind: 'gavel',
+  },
+  ocupada: {
+    label: 'OCUPADA',
+    className:
+      'bg-rose-800 text-white border-rose-900 font-bold tracking-wide uppercase',
+    kind: 'warning',
+  },
+  ejidal: {
+    label: 'EJIDAL',
+    className:
+      'bg-amber-700 text-white border-amber-800 font-bold tracking-wide uppercase',
+    kind: 'warning',
+  },
+  'cash-formal': {
+    label: 'SOLO CONTADO',
+    className:
+      'bg-rose-100 text-rose-900 border-rose-300 font-bold tracking-wide uppercase',
+    kind: 'cash',
+  },
+}
+
 export const USER_STATUS_META: Record<
   UserPropertyStatus,
   { label: string; badgeClass: string }

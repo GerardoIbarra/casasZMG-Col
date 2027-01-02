@@ -5,6 +5,7 @@ import {
   Buildings,
   Car,
   CheckCircle,
+  Gavel,
   Heart,
   House,
   MapPin,
@@ -13,11 +14,13 @@ import {
   Scales,
   ShieldWarning,
   Train,
+  Warning,
 } from '@phosphor-icons/react'
 import type { Property, UserPropertyStatus } from '../types'
 import {
   CATEGORY_META,
   LEGAL_RISK_LABEL,
+  REMATE_BADGE_META,
   TRANSIT_BADGE_CLASS,
   USER_STATUS_META,
   formatMxn,
@@ -74,11 +77,26 @@ export function PropertyCard({
           <span className="rounded-md bg-slate-100 px-1.5 py-0.5 font-mono text-[11px] font-semibold text-slate-700 tabular-nums">
             #{property.id}
           </span>
-          <span
-            className={`inline-flex items-center gap-1 rounded-md border px-2 py-0.5 text-[11px] font-semibold ${cat.badgeClass}`}
-          >
-            {cat.shortLabel}
-          </span>
+          {REMATE_BADGE_META[property.legalRisk] ? (
+            <span
+              className={`inline-flex items-center gap-1 rounded-md border px-2 py-0.5 text-[10px] ${REMATE_BADGE_META[property.legalRisk]!.className}`}
+            >
+              {REMATE_BADGE_META[property.legalRisk]!.kind === 'gavel' ? (
+                <Gavel size={11} weight="fill" />
+              ) : REMATE_BADGE_META[property.legalRisk]!.kind === 'warning' ? (
+                <Warning size={11} weight="fill" />
+              ) : (
+                <ShieldWarning size={11} weight="fill" />
+              )}
+              <span>{REMATE_BADGE_META[property.legalRisk]!.label}</span>
+            </span>
+          ) : (
+            <span
+              className={`inline-flex items-center gap-1 rounded-md border px-2 py-0.5 text-[11px] font-semibold ${cat.badgeClass}`}
+            >
+              {cat.shortLabel}
+            </span>
+          )}
           {userStatus && userStatus !== 'pending' && (
             <span
               className={`rounded-md border px-2 py-0.5 text-[11px] font-medium ${USER_STATUS_META[userStatus].badgeClass}`}

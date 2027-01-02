@@ -137,24 +137,6 @@ export function FilterBar({
             <span>Solo ventas formales (ocultar remates)</span>
           </label>
 
-          <label className="inline-flex cursor-pointer items-center gap-2 rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-xs font-semibold text-slate-800 select-none hover:bg-slate-100">
-            <input
-              type="checkbox"
-              checked={filters.maxPrice === 1_500_000}
-              onChange={(e) =>
-                onChange({
-                  maxPrice: e.target.checked ? 1_500_000 : MAX_CATALOG_PRICE,
-                  category:
-                    e.target.checked && filters.category === 'houses-open'
-                      ? 'all'
-                      : filters.category,
-                })
-              }
-              className="h-4 w-4 rounded border-slate-300 accent-emerald-700"
-            />
-            <span>Solo ≤ $1.5M</span>
-          </label>
-
           {showViewToggle && onViewModeChange && (
             <div className="inline-flex rounded-lg border border-slate-200 bg-slate-100 p-0.5">
               <button
@@ -198,7 +180,47 @@ export function FilterBar({
         </div>
       </div>
 
-      {/* Row 2: Category pills */}
+      {/* Row 2: Quick budget presets + Category pills */}
+      <div className="flex flex-wrap items-center gap-2">
+        <span className="text-[11px] font-semibold text-slate-500">
+          Presupuesto:
+        </span>
+        {(
+          [
+            { label: '≤ $900k', value: 900_000 },
+            { label: '≤ $1.35M (Unamos)', value: 1_350_000 },
+            { label: '≤ $1.5M', value: 1_500_000 },
+            { label: 'Sin tope', value: MAX_CATALOG_PRICE },
+          ] as const
+        ).map((preset) => {
+          const isActive = filters.maxPrice === preset.value
+          return (
+            <button
+              key={preset.label}
+              type="button"
+              onClick={() =>
+                onChange({
+                  maxPrice: preset.value,
+                  category:
+                    preset.value <= 1_500_000 &&
+                    filters.category === 'houses-open'
+                      ? 'all'
+                      : filters.category,
+                })
+              }
+              aria-pressed={isActive}
+              className={`rounded-lg border px-2.5 py-1 text-xs font-semibold transition-colors cursor-pointer ${
+                isActive
+                  ? 'border-slate-900 bg-slate-900 text-white'
+                  : 'border-slate-200 bg-slate-50 text-slate-700 hover:border-slate-300 hover:bg-slate-100'
+              }`}
+            >
+              {preset.label}
+            </button>
+          )
+        })}
+      </div>
+
       <div className="flex items-center gap-1.5 overflow-x-auto pb-0.5 no-scrollbar">
         {CATEGORIES.map((cat) => {
           const isActive = filters.category === cat.value
@@ -335,9 +357,9 @@ export function FilterBar({
           <div className="flex h-[30px] items-center">
             <input
               type="range"
-              min={500_000}
+              min={300_000}
               max={MAX_CATALOG_PRICE}
-              step={250_000}
+              step={50_000}
               value={filters.maxPrice}
               onChange={(e) =>
                 onChange({ maxPrice: Number(e.target.value) })

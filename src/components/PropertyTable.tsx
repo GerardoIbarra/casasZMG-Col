@@ -1,15 +1,18 @@
 import {
   ArrowSquareOut,
   CheckCircle,
+  Gavel,
   Heart,
   Question,
   Scales,
   ShieldWarning,
+  Warning,
 } from '@phosphor-icons/react'
 import type { Property, UserPropertyStatus } from '../types'
 import {
   CATEGORY_META,
   LEGAL_RISK_LABEL,
+  REMATE_BADGE_META,
   TRANSIT_BADGE_CLASS,
   USER_STATUS_META,
   formatMxn,
@@ -95,11 +98,30 @@ export function PropertyTable({
                       </div>
                     )}
                     <div className="mt-1 flex flex-wrap gap-1">
-                      <span
-                        className={`inline-block rounded border px-1.5 py-0.5 text-[10px] font-semibold ${cat.badgeClass}`}
-                      >
-                        {cat.shortLabel}
-                      </span>
+                      {REMATE_BADGE_META[property.legalRisk] ? (
+                        <span
+                          className={`inline-flex items-center gap-1 rounded border px-1.5 py-0.5 text-[10px] ${REMATE_BADGE_META[property.legalRisk]!.className}`}
+                        >
+                          {REMATE_BADGE_META[property.legalRisk]!.kind ===
+                          'gavel' ? (
+                            <Gavel size={10} weight="fill" />
+                          ) : REMATE_BADGE_META[property.legalRisk]!.kind ===
+                            'warning' ? (
+                            <Warning size={10} weight="fill" />
+                          ) : (
+                            <ShieldWarning size={10} weight="fill" />
+                          )}
+                          <span>
+                            {REMATE_BADGE_META[property.legalRisk]!.label}
+                          </span>
+                        </span>
+                      ) : (
+                        <span
+                          className={`inline-block rounded border px-1.5 py-0.5 text-[10px] font-semibold ${cat.badgeClass}`}
+                        >
+                          {cat.shortLabel}
+                        </span>
+                      )}
                       {userStatus && userStatus !== 'pending' && (
                         <span
                           className={`inline-block rounded border px-1.5 py-0.5 text-[10px] font-medium ${USER_STATUS_META[userStatus].badgeClass}`}

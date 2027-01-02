@@ -8,6 +8,7 @@ import {
   Check,
   CheckCircle,
   Copy,
+  Gavel,
   Heart,
   MapPin,
   NotePencil,
@@ -17,6 +18,7 @@ import {
   Scales,
   ShieldWarning,
   Train,
+  Warning,
   X,
 } from '@phosphor-icons/react'
 import { SEARCH_PROFILE } from '../data/catalog'
@@ -24,6 +26,7 @@ import type { Property, UserPropertyStatus } from '../types'
 import {
   CATEGORY_META,
   LEGAL_RISK_LABEL,
+  REMATE_BADGE_META,
   TRANSIT_BADGE_CLASS,
   USER_STATUS_META,
   buildGoogleMapsSearchUrl,
@@ -136,11 +139,27 @@ export function PropertyDetailDrawer({
               <span className="rounded-md bg-slate-100 px-1.5 py-0.5 font-mono text-xs font-semibold text-slate-700 tabular-nums">
                 #{property.id}
               </span>
-              <span
-                className={`rounded-md border px-2 py-0.5 text-[11px] font-semibold ${cat.badgeClass}`}
-              >
-                {cat.label}
-              </span>
+              {REMATE_BADGE_META[property.legalRisk] ? (
+                <span
+                  className={`inline-flex items-center gap-1 rounded-md border px-2 py-0.5 text-[11px] ${REMATE_BADGE_META[property.legalRisk]!.className}`}
+                >
+                  {REMATE_BADGE_META[property.legalRisk]!.kind === 'gavel' ? (
+                    <Gavel size={12} weight="fill" />
+                  ) : REMATE_BADGE_META[property.legalRisk]!.kind ===
+                    'warning' ? (
+                    <Warning size={12} weight="fill" />
+                  ) : (
+                    <ShieldWarning size={12} weight="fill" />
+                  )}
+                  <span>{REMATE_BADGE_META[property.legalRisk]!.label}</span>
+                </span>
+              ) : (
+                <span
+                  className={`rounded-md border px-2 py-0.5 text-[11px] font-semibold ${cat.badgeClass}`}
+                >
+                  {cat.label}
+                </span>
+              )}
             </div>
             <h2
               id="drawer-title"
